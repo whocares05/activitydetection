@@ -1,0 +1,17 @@
+# Virtual Environment
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Models (Optionally ignore large models if needed, but keeping nano model is fine usually)
+# yolov8n.pt
+
+# System
+.DS_Store
+Thumbs.db
